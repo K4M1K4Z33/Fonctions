@@ -1,16 +1,21 @@
 #include <stdio.h>
 
 int est_pair(int nombre) {
-    return nombre % 2 == 0;
+    if(nombre % 2 == 0) {
+        return 1;
+    } else {
+        return 0;
+    }
 }
 
 int main() {
-    int nombre;
+    int n;
     
     printf("Entrez un nombre: ");
-    scanf("%d", &nombre);
+    scanf("%d", &n);
     
-    if(est_pair(nombre)) {
+    int resultat = est_pair(n);
+    if(resultat == 1) {
         printf("Pair");
     } else {
         printf("Impair");
